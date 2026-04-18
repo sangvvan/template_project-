@@ -1,0 +1,23 @@
+# Agent Team Configuration
+# Edit this file to change team behavior
+
+# INTERACTIVE mode
+# false = fully automatic, no questions, you just read the PR (default)
+# true  = agents pause after each phase and ask for your input
+INTERACTIVE=false
+
+# AUTO_MERGE
+# true  = auto-merge PR if review passes
+# false = open PR but wait for manual merge
+AUTO_MERGE=false
+
+# LOCAL_LLM
+# true  = use LM Studio for local tasks (must be running)
+# false = skip local tasks, run everything on Claude Code
+LOCAL_LLM=true
+
+# SKIP_PHASES
+# Comma-separated list of phases to skip (1=BA, 2=Architect, 3=Local, 4=Impl, 5=QA, 6=PR)
+# Example: SKIP_PHASES=5,6  → skip QA and PR (useful during rapid iteration)
+# Leave empty to run all phases
+SKIP_PHASES=
