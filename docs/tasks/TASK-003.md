@@ -7,7 +7,7 @@ traces_to   : US-001
 assigned_to : Backend Agent
 estimate    : 2h
 status      : todo
-created_at  : (fill in date)
+created_at  : 2026-04-19
 ```
 
 ## llm_execution

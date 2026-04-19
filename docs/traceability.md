@@ -11,9 +11,11 @@
 | REQ-001    | US-002     | TASK-005  | todo   | iOS     |
 | REQ-001    | US-002     | TASK-006  | todo   | Backend |
 | REQ-001    | US-003     | TASK-007  | todo   | iOS     |
-| REQ-001    | US-003     | TASK-008  | todo   | Backend |
-| REQ-002    | US-004     | —         | todo   | —       |
-| REQ-002    | US-005     | —         | todo   | —       |
+| REQ-001    | US-003     | TASK-008  | todo   | iOS     |
+| REQ-001    | US-003     | TASK-009  | todo   | Backend |
+| REQ-002    | US-004     | TASK-010  | todo   | iOS     |
+| REQ-002    | US-005     | TASK-011  | todo   | iOS     |
+| REQ-002    | US-005     | TASK-012  | todo   | Backend |
 
 ---
 
@@ -21,8 +23,8 @@
 
 | ID          | Supersedes | Status     | Change Reason |
 |-------------|------------|------------|---------------|
-| REQ-001     | (none)     | active     | —             |
-| REQ-002     | (none)     | active     | —             |
+| REQ-001     | (none)     | active     | Initial — Browse and view specialty food products |
+| REQ-002     | (none)     | active     | Initial — Add to cart and manage cart |
 
 ---
 
@@ -41,7 +43,13 @@
 ```
 Requirements : 2 active (REQ-001, REQ-002)
 User Stories : 5 (US-001 through US-005)
-Tasks        : 8 planned (TASK-001 through TASK-008)
-Implemented  : 0 / 8
-QA Passed    : 0 / 8
+Tasks        : 12 (TASK-001 through TASK-012)
+Implemented  : 0 / 12
+QA Passed    : 0 / 12
+
+## Architecture Decisions
+
+| ADR    | Title                          | Status   |
+|--------|--------------------------------|----------|
+| ADR-001| Product Catalog Schema Design  | Accepted |
 ```

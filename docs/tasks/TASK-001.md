@@ -7,7 +7,7 @@ traces_to   : US-001
 assigned_to : iOS Agent
 estimate    : 3h
 status      : todo
-created_at  : (fill in date)
+created_at  : 2026-04-19
 ```
 
 ## llm_execution
