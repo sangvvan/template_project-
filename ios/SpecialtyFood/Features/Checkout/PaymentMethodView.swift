@@ -239,9 +239,18 @@ enum DesignSystem {
 
 // MARK: - Preview
 
-#Preview {
-    PaymentMethodView(
-        viewModel: CheckoutViewModel(cartItems: []),
-        totalAmount: 85000
-    )
+#Preview("VNPay Selected") {
+    let mockProduct = Product(id: UUID(), name: "Dried Jackfruit", price: 85000, image: nil)
+    let mockItem = CartItem(id: UUID(), product: mockProduct, quantity: 2)
+    let checkoutVM = CheckoutViewModel(cartItems: [mockItem])
+    return PaymentMethodView(viewModel: checkoutVM, totalAmount: 170000)
+}
+
+#Preview("Momo Selected") {
+    let mockProduct = Product(id: UUID(), name: "Premium Cashews", price: 120000, image: nil)
+    let mockItem = CartItem(id: UUID(), product: mockProduct, quantity: 1)
+    let checkoutVM = CheckoutViewModel(cartItems: [mockItem])
+    let paymentVM = PaymentViewModel(checkoutViewModel: checkoutVM)
+    // Note: In real preview, the PaymentViewModel would be at .momo state
+    return PaymentMethodView(viewModel: checkoutVM, totalAmount: 120000)
 }

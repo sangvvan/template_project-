@@ -13,7 +13,7 @@
 | REQ-001    | US-003     | TASK-007  | todo   | iOS     |
 | REQ-001    | US-003     | TASK-008  | todo   | iOS     |
 | REQ-001    | US-003     | TASK-009  | todo   | Backend |
-| REQ-002    | US-004     | TASK-010  | todo   | iOS     |
+| REQ-002    | US-006     | TASK-010  | done   | iOS     |
 | REQ-002    | US-005     | TASK-011  | todo   | iOS     |
 | REQ-002    | US-005     | TASK-012  | todo   | Backend |
 
@@ -42,9 +42,9 @@
 
 ```
 Requirements : 2 active (REQ-001, REQ-002)
-User Stories : 5 (US-001 through US-005)
+User Stories : 6 (US-001 through US-006)
 Tasks        : 12 (TASK-001 through TASK-012)
-Implemented  : 0 / 12
+Implemented  : 1 / 12 (TASK-010)
 QA Passed    : 0 / 12
 
 ## Architecture Decisions

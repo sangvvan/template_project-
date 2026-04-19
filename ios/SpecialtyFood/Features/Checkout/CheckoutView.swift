@@ -140,8 +140,14 @@ struct Product: Identifiable {
 
 // MARK: - Preview
 
-#Preview {
-    CheckoutView(cartItems: [
-        CartItem(id: UUID(), product: Product(id: UUID(), name: "Dried Jackfruit", price: 85000, image: nil), quantity: 2)
-    ])
+#Preview("Checkout") {
+    let mockProduct = Product(id: UUID(), name: "Dried Jackfruit Da Lat", price: 85000, image: nil)
+    let mockItem = CartItem(id: UUID(), product: mockProduct, quantity: 2)
+    return CheckoutView(cartItems: [mockItem])
+}
+
+#Preview("Empty Address") {
+    let mockProduct = Product(id: UUID(), name: "Premium Cashews", price: 120000, image: nil)
+    let mockItem = CartItem(id: UUID(), product: mockProduct, quantity: 1)
+    return CheckoutView(cartItems: [mockItem])
 }
