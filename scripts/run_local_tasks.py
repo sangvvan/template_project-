@@ -20,7 +20,7 @@ from datetime import date
 from openai import OpenAI
 
 LM_STUDIO_URL = "http://localhost:1234/v1"
-MODEL_ID       = "google/gemma-4-e4b"
+MODEL_ID       = "gemma-4"
 TASKS_DIR      = "docs/tasks"
 OUTPUT_DIR     = "output/local"
 

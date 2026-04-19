@@ -69,7 +69,7 @@ elif [ "$CMD" = "/fix" ]; then
   BRANCH="fix/$(echo "$ARG1" | tr '[:upper:]' '[:lower:]' | sed 's/ /-/g' | cut -c1-40)"
   git checkout -b "$BRANCH" 2>/dev/null || git checkout "$BRANCH"
 
-  claude --print --dangerously-skip-permissions \
+  claude -p --dangerously-skip-permissions \
     "Read CLAUDE.md.
      You are the iOS Agent and Backend Agent combined.
 
@@ -119,7 +119,7 @@ elif [ "$CMD" = "/req" ]; then
   [ -z "$ARG1" ] && echo "Usage: ./run.sh /req \"new requirement text\"" && exit 1
   header "/req: $ARG1"
 
-  claude --print --dangerously-skip-permissions \
+  claude -p --dangerously-skip-permissions \
     "Read CLAUDE.md and all files in docs/requirements/.
      You are the BA Agent.
 
@@ -154,7 +154,7 @@ elif [ "$CMD" = "/test" ]; then
   TARGET="${ARG1:-all}"
   header "/test: $TARGET"
 
-  claude --print --dangerously-skip-permissions \
+  claude -p --dangerously-skip-permissions \
     "Read CLAUDE.md.
      You are the QA Agent.
      Target: $TARGET
@@ -196,7 +196,7 @@ elif [ "$CMD" = "/review" ]; then
   PR_TITLE=$(gh pr view "$ARG1" --json title -q .title 2>/dev/null)
   PR_BODY=$(gh pr view "$ARG1" --json body -q .body 2>/dev/null)
 
-  REVIEW=$(claude --print --dangerously-skip-permissions \
+  REVIEW=$(claude -p --dangerously-skip-permissions \
     "You are a senior engineer reviewing a pull request.
 
      PR #$ARG1: $PR_TITLE
@@ -275,7 +275,7 @@ elif [ "$CMD" = "/status" ]; then
 elif [ "$CMD" = "/retro" ]; then
   header "/retro"
 
-  claude --print --dangerously-skip-permissions \
+  claude -p --dangerously-skip-permissions \
     "Read CLAUDE.md, docs/traceability.md, and all reports in output/reports/.
 
      You are the team lead writing a retrospective.
@@ -315,7 +315,7 @@ elif [ "$CMD" = "/release" ]; then
   VERSION="$ARG1"
   header "/release: $VERSION"
 
-  NOTES=$(claude --print --dangerously-skip-permissions \
+  NOTES=$(claude -p --dangerously-skip-permissions \
     "Read docs/traceability.md and all files in output/reports/.
      You are the DevOps Agent writing release notes.
 
@@ -350,16 +350,17 @@ elif [ "$CMD" = "/release" ]; then
   done_msg "Release $VERSION tagged and notes saved to docs/releases/$VERSION.md"
 
 # ══════════════════════════════════════════════════════════════
+# Unknown command
+# ══════════════════════════════════════════════════════════════
+else
+  echo ""
+# ══════════════════════════════════════════════════════════════
 # /skill — Create a new custom skill
 # ══════════════════════════════════════════════════════════════
 elif [ "$CMD" = "/skill" ]; then
   bash scripts/new-skill.sh "$ARG1" "$ARG2"
 
-# ══════════════════════════════════════════════════════════════
-# Unknown command
-# ══════════════════════════════════════════════════════════════
-else
-  echo ""
+
   echo "  Unknown command: $CMD"
   echo "  Run ./run.sh /help to see all commands."
   echo ""

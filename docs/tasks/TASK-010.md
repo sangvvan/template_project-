@@ -6,8 +6,9 @@ id          : TASK-010
 traces_to   : US-006
 assigned_to : iOS Agent
 estimate    : 6h
-status      : todo
+status      : done
 created_at  : 2026-04-19
+completed_at: 2026-04-19
 ```
 
 ## llm_execution

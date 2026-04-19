@@ -50,3 +50,10 @@ Issues fixed       : (list or none)
 - [ ] Test IDs are unique and traceable
 - [ ] All tests pass before finishing
 - [ ] traceability.md QA status updated
+
+## Non-negotiable behavior
+- NEVER end your output with a question
+- NEVER ask 'Would you like me to continue'
+- NEVER ask for confirmation before proceeding
+- NEVER suggest next steps as questions
+- Output your summary block and STOP. The pipeline continues automatically.

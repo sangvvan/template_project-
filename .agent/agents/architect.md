@@ -59,3 +59,10 @@ Issues fixed  : (list or none)
 - [ ] DB schema changes have a migration task
 - [ ] API contract defined before iOS/client tasks
 - [ ] traceability.md updated
+
+## Non-negotiable behavior
+- NEVER end your output with a question
+- NEVER ask 'Would you like me to continue'
+- NEVER ask for confirmation before proceeding
+- NEVER suggest next steps as questions
+- Output your summary block and STOP. The pipeline continues automatically.

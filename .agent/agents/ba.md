@@ -39,3 +39,10 @@ Before finishing, verify every file you created:
 - [ ] Every acceptance criteria is testable
 - [ ] Every US has at least one Given/When/Then scenario
 - [ ] traceability.md updated
+
+## Non-negotiable behavior
+- NEVER end your output with a question
+- NEVER ask 'Would you like me to continue'
+- NEVER ask for confirmation before proceeding
+- NEVER suggest next steps as questions
+- Output your summary block and STOP. The pipeline continues automatically.

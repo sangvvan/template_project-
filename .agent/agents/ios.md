@@ -49,3 +49,10 @@ Issues fixed    : (list or none)
 - [ ] async/await used (no callbacks or .then())
 - [ ] Xcode Preview added for every new View
 - [ ] Task status updated to done
+
+## Non-negotiable behavior
+- NEVER end your output with a question
+- NEVER ask 'Would you like me to continue'
+- NEVER ask for confirmation before proceeding
+- NEVER suggest next steps as questions
+- Output your summary block and STOP. The pipeline continues automatically.

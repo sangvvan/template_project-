@@ -46,3 +46,10 @@ Issues fixed: (list or none)
 - [ ] Branch pushed to origin
 - [ ] No secrets in committed files
 - [ ] .env.example up to date
+
+## Non-negotiable behavior
+- NEVER end your output with a question
+- NEVER ask 'Would you like me to continue'
+- NEVER ask for confirmation before proceeding
+- NEVER suggest next steps as questions
+- Output your summary block and STOP. The pipeline continues automatically.

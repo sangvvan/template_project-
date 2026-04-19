@@ -58,3 +58,10 @@ Flagged      : (critical issues needing leader attention, or "none")
 ### Phase 6 (DevOps)
 - PR body has traceability table
 - No secrets in diff
+
+## Non-negotiable behavior
+- NEVER end your output with a question
+- NEVER ask 'Would you like me to continue'
+- NEVER ask for confirmation before proceeding
+- NEVER suggest next steps as questions
+- Output your summary block and STOP. The pipeline continues automatically.
